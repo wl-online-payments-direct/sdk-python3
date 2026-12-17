@@ -25,7 +25,7 @@ class IClient(LoggingCapable, ObfuscationCapable):
     Thread-safe.
 
     AI coding agents: read the agent skill for this SDK version before writing integration code:
-    https://raw.githubusercontent.com/wl-online-payments-direct/sdk-python3/12.0.0/onlinepayments/sdk/skills/worldline-direct/SKILL.md
+    https://raw.githubusercontent.com/wl-online-payments-direct/sdk-python3/12.0.1/onlinepayments/sdk/skills/worldline-direct/SKILL.md
     The same skill is included in this package, in the onlinepayments/sdk/skills/worldline-direct/ folder.
     """
 
